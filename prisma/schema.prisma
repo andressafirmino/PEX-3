@@ -13,6 +13,12 @@ datasource db {
   provider = "postgresql"
 }
 
-model Teste {
-  id Int @id @default(autoincrement())
+model Products {
+  id          Int      @id @default(autoincrement())
+  name        String
+  price       Float
+  description String
+  type        String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
 }

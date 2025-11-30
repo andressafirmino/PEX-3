@@ -2,16 +2,19 @@
   "compilerOptions": {
     "outDir": "dist",
     "esModuleInterop": true,
-    "module": "CommonJS",
-    "moduleResolution": "Node",
-    "baseUrl": ".",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "target": "es2022",
+    "rootDirs": ["src"],
+    "baseUrl": "./src",
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
-    }
+      "@/*": ["*"]
+    },
+     "plugins": [
+      {
+        "transform": "typescript-transform-paths"
+      }
+    ]
   },
-  "ts-node": {
-    "esm": true
-  },
+  "include": ["src"]
 }
