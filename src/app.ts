@@ -3,7 +3,7 @@ import 'express-async-errors';
 import express, { Express } from 'express';
 import cors from 'cors';
 import { handleApplicationErrors } from '@/middlewares';
-import {  productsRouter} from '@/routers';
+import {  adminRouter, productsRouter} from '@/routers';
 import { connectDb, disconnectDB } from '@/config';
 
 
@@ -13,6 +13,7 @@ app
   .use(express.json())
   .get('/health', (_req, res) => res.send('OK!'))
   .use('/products', productsRouter)
+  .use('/users', adminRouter)
 
   .use(handleApplicationErrors);
   

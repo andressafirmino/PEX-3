@@ -1,6 +1,12 @@
 {
   "extends": "./tsconfig.json",
-  "exclude": [
-    "tests"
-  ]
+  "compilerOptions": {
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["tests", "dist", "node_modules"]
 }

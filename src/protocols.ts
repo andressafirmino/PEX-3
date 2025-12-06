@@ -12,8 +12,14 @@ export type RequestError = {
 };
 
 export type Products = {
-    name: string;
-    price: number;
-    description: string;
-    type: string;
+  name: string;
+  price: number;
+  description: string;
+  type: string;
+  imageUrl?: string;
 };
+
+export type Admin = {
+  user: string;
+  password: string;
+}
